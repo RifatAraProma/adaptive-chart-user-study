@@ -1,0 +1,352 @@
+{
+  "dataset": "stock_aapl_volume",
+  "total_samples": 43700,
+  "num_files": 1900,
+  "scales": {
+    "change_points_delta": {
+      "type": "error",
+      "excellent": 3.0,
+      "good": 6.0,
+      "fair": 10.0,
+      "min": 0.0,
+      "max": 13.0,
+      "distribution": {
+        "excellent": 550,
+        "good": 460,
+        "fair": 427,
+        "poor": 463,
+        "total": 1900
+      }
+    },
+    "curvature_l1": {
+      "type": "error",
+      "excellent": 4.771184716200063e-07,
+      "good": 5.871651265575019e-07,
+      "fair": 9.139231016025232e-06,
+      "min": 0.0,
+      "max": 223743.7450203137,
+      "distribution": {
+        "excellent": 475,
+        "good": 476,
+        "fair": 474,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "curvature_linf": {
+      "type": "error",
+      "excellent": 0.0002372810826778108,
+      "good": 0.00023728108272145712,
+      "fair": 0.008709252558591889,
+      "min": 0.0,
+      "max": 34063200.0,
+      "distribution": {
+        "excellent": 475,
+        "good": 604,
+        "fair": 346,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "extrema_bottleneck": {
+      "type": "error",
+      "excellent": -1769700.0,
+      "good": -1458224.0,
+      "fair": 11264848.0,
+      "min": -1769700.0,
+      "max": 68340848.0,
+      "distribution": {
+        "excellent": 942,
+        "good": 18,
+        "fair": 476,
+        "poor": 464,
+        "total": 1900
+      }
+    },
+    "extrema_wasserstein": {
+      "type": "error",
+      "excellent": -14197051.657678232,
+      "good": -4564973.899109598,
+      "fair": 13428167.078339782,
+      "min": -35185984.15680607,
+      "max": 94145826.0212008,
+      "distribution": {
+        "excellent": 475,
+        "good": 485,
+        "fair": 476,
+        "poor": 464,
+        "total": 1900
+      }
+    },
+    "level_l1": {
+      "type": "error",
+      "excellent": 6979074.221812467,
+      "good": 9928601.940280924,
+      "fair": 14700177.761114193,
+      "min": 0.0,
+      "max": 80744974.86077963,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "level_linf": {
+      "type": "error",
+      "excellent": 69232162.73885347,
+      "good": 100207206.17858082,
+      "fair": 116041600.0,
+      "min": 0.0,
+      "max": 149159900.0,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 476,
+        "poor": 474,
+        "total": 1900
+      }
+    },
+    "mean_delta": {
+      "type": "error",
+      "excellent": 31921.813588457182,
+      "good": 1384705.6643347181,
+      "fair": 5935593.381728919,
+      "min": 0.0,
+      "max": 80744974.86077963,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "noise_auc_delta": {
+      "type": "error",
+      "excellent": 686286601.9794369,
+      "good": 1520650518.621292,
+      "fair": 7565928499.409912,
+      "min": 0.0,
+      "max": 100674927672.75253,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "noise_l1": {
+      "type": "error",
+      "excellent": 7041841.998337229,
+      "good": 8282313.9928111,
+      "fair": 12414421.357052615,
+      "min": 0.0,
+      "max": 80744974.86077963,
+      "distribution": {
+        "excellent": 479,
+        "good": 473,
+        "fair": 473,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "noise_linf": {
+      "type": "error",
+      "excellent": 63998070.97344661,
+      "good": 79406429.3575971,
+      "fair": 91817315.4938213,
+      "min": 0.0,
+      "max": 161298012.82287988,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "periodicity_amplitude_delta": {
+      "type": "error",
+      "excellent": 100293.62969260768,
+      "good": 435088.58432628016,
+      "fair": 969684.0561939685,
+      "min": 0.0,
+      "max": 20818844.091523595,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "periodicity_num_periods_delta": {
+      "type": "error",
+      "excellent": 0.0,
+      "good": 16.0,
+      "fair": 18.5,
+      "min": 0.0,
+      "max": 30.0,
+      "distribution": {
+        "excellent": 633,
+        "good": 547,
+        "fair": 710,
+        "poor": 10,
+        "total": 1900
+      }
+    },
+    "regimes_delta": {
+      "type": "error",
+      "excellent": 3.0,
+      "good": 6.0,
+      "fair": 10.0,
+      "min": 0.0,
+      "max": 13.0,
+      "distribution": {
+        "excellent": 550,
+        "good": 460,
+        "fair": 427,
+        "poor": 463,
+        "total": 1900
+      }
+    },
+    "regression_l1": {
+      "type": "error",
+      "excellent": 180087.11333280706,
+      "good": 1517707.7504017837,
+      "fair": 6597415.611128631,
+      "min": 0.0,
+      "max": 80744974.86077963,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "regression_linf": {
+      "type": "error",
+      "excellent": 365056.2575708702,
+      "good": 2231234.86664081,
+      "fair": 8359046.809368694,
+      "min": 0.0,
+      "max": 115986856.04848143,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "roughness_delta": {
+      "type": "error",
+      "excellent": 4744479.216214657,
+      "good": 12953694.745298374,
+      "fair": 14333165.738404721,
+      "min": 0.0,
+      "max": 111206289.4845998,
+      "distribution": {
+        "excellent": 475,
+        "good": 497,
+        "fair": 453,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "slope_l1": {
+      "type": "error",
+      "excellent": 9515148.20966685,
+      "good": 9660426.041520648,
+      "fair": 9939828.81753571,
+      "min": 0.0,
+      "max": 13036601.92692905,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "slope_linf": {
+      "type": "error",
+      "excellent": 78169465.19487865,
+      "good": 78277992.7800895,
+      "fair": 88198170.4617816,
+      "min": 0.0,
+      "max": 135082089.68948644,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 489,
+        "poor": 461,
+        "total": 1900
+      }
+    },
+    "spikes_dips_bottleneck": {
+      "type": "error",
+      "excellent": 18422255.0,
+      "good": 45266988.0,
+      "fair": 45266988.0,
+      "min": 0.0,
+      "max": 45266988.0,
+      "distribution": {
+        "excellent": 475,
+        "good": 1425,
+        "fair": 0,
+        "poor": 0,
+        "total": 1900
+      }
+    },
+    "spikes_dips_wasserstein": {
+      "type": "error",
+      "excellent": 444468604.5211289,
+      "good": 789784683.9685543,
+      "fair": 953181031.7402762,
+      "min": 0.0,
+      "max": 1596714455.9785223,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 476,
+        "poor": 474,
+        "total": 1900
+      }
+    },
+    "trend_l1": {
+      "type": "error",
+      "excellent": 639888.1781869656,
+      "good": 2104427.317063911,
+      "fair": 6836127.283577031,
+      "min": 0.0,
+      "max": 80744974.8607797,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    },
+    "trend_linf": {
+      "type": "error",
+      "excellent": 1999692.0234923176,
+      "good": 6347732.182615444,
+      "fair": 18726742.743127756,
+      "min": 0.0,
+      "max": 131939834.27291423,
+      "distribution": {
+        "excellent": 475,
+        "good": 475,
+        "fair": 475,
+        "poor": 475,
+        "total": 1900
+      }
+    }
+  }
+}

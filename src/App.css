@@ -1,0 +1,43 @@
+.container {
+  padding: 16px;
+}
+
+.feature-ranking {
+  margin-top: 16px;
+}
+
+.draggable-item {
+  margin-bottom: 8px;
+  padding: 8px;
+  background-color: #e0e0e0;
+  border-radius: 8px;
+  cursor: grab;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.chart-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.chart-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.chart-item .slider-container {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.chart-item .slider-container .slider-label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
